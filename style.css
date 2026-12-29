@@ -1,0 +1,101 @@
+/* Mobile-first, clean look at ~360px */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #f5f7fa;
+  color: #1a1a1a;
+  max-width: 360px;
+  margin: 0 auto;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  background: #2563eb;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+nav {
+  display: flex;
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+nav button {
+  flex: 1;
+  padding: 0.85rem;
+  border: none;
+  background: transparent;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #6b7280;
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+}
+
+nav button[aria-current="page"] {
+  color: #2563eb;
+  border-bottom-color: #2563eb;
+}
+
+main {
+  flex: 1;
+  padding: 1.25rem;
+}
+
+.screen[hidden] {
+  display: none;
+}
+
+.screen h2 {
+  font-size: 1.15rem;
+  margin-bottom: 0.75rem;
+  color: #111827;
+}
+
+.screen p {
+  line-height: 1.5;
+  color: #4b5563;
+}
+
+#timetable-list {
+  list-style: none;
+}
+
+#timetable-list li {
+  background: white;
+  border-radius: 8px;
+  padding: 0.9rem 1rem;
+  margin-bottom: 0.6rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+  border-left: 4px solid #2563eb;
+}
+
+#timetable-list .time {
+  font-weight: 600;
+  color: #2563eb;
+  font-size: 0.95rem;
+}
+
+#timetable-list .subject {
+  font-size: 1rem;
+  margin: 0.2rem 0;
+}
+
+#timetable-list .meta {
+  font-size: 0.8rem;
+  color: #6b7280;
+}

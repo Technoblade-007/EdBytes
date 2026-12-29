@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ClassFlow Timetable</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>ClassFlow</h1>
+  </header>
+
+  <nav role="navigation" aria-label="Main">
+    <button id="tab-home" type="button" onclick="showScreen('home')">Home</button>
+    <button id="tab-timetable" type="button" onclick="showScreen('timetable')">Timetable</button>
+  </nav>
+
+  <main>
+    <section id="screen-home" class="screen">
+      <h2>Welcome</h2>
+      <p>Welcome to ClassFlow — your simple class timetable. Switch to the Timetable tab to see today's schedule.</p>
+    </section>
+
+    <section id="screen-timetable" class="screen" hidden>
+      <h2>Today's Classes</h2>
+      <ul id="timetable-list"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
