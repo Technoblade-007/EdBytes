@@ -1,0 +1,11 @@
+CaseID,Check,HowToTest,Expected,Result360,Result1024,Note,AfterFix360,AfterFix1024
+T01,Layout,Open the app and try to scroll sideways,No sideways scrolling and every control is fully visible,Fail,Pass,Fixed width 420px caused horizontal scroll on 360px,Pass,Pass
+T02,Touch targets,Inspect Start Pause and Reset in DevTools and read each box size,Each button is at least 48 x 48 CSS pixels,Fail,Fail,Buttons had min-height 32px,Pass,Pass
+T03,Labels,Read the minutes field before and after typing a number,A visible text label names the field at all times,Fail,Fail,No visible label element for the input,Pass,Pass
+T04,Countdown,Enter 2 and tap Start then watch for 5 seconds,The display shows 02:00 and then drops by one second each second,Pass,Pass,Works as expected,Pass,Pass
+T05,Pause,While a session runs tap Pause and wait 3 seconds then tap Start,The time does not change while paused and resumes from the same value,Pass,Pass,Works as expected,Pass,Pass
+T06,Reset,Enter 2 and tap Start then wait 3 seconds and tap Reset,The timer stops and the display shows 02:00 again,Fail,Fail,reset() left remaining=0 and never refreshed the display to the input value,Pass,Pass
+T07,Input check,Enter 0 then 61 then 2.5 and tap Start after each,A message asks for whole minutes from 1 to 60 and no countdown starts,Pass,Pass,chosenMinutes() correctly rejects invalid values,Pass,Pass
+T08,Completion,Enter 1 and tap Start then wait one minute,The display reaches 00:00 with a completion message and Completed sessions rises by 1,Fail,Fail,localStorage wrote a different key than it read,Pass,Pass
+T09,Saved count,After T08 reload the page,Completed sessions shows the same number as before the reload,Fail,Fail,Key mismatch meant sessions were never restored,Pass,Pass
+T10,Version,Read the version line at the bottom of the app,It matches APP_VERSION in app.js,Pass,Pass,Version shown matches constant (updated to 1.0.1 after fix),Pass,Pass
